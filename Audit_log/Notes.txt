@@ -1,0 +1,9 @@
+Create schema for log that you want to keep during AudioData,that may be
+resource/product
+resource/product id
+user
+user id
+action
+time
+ip
+
